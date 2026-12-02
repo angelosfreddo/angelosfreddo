@@ -17,7 +17,7 @@ Hands-on background in cloud support, network engineering, virtualization, and p
 | **Infrastructure & Network Security** | System Hardening, `nftables`, pfSense, MikroTik, SonicWall, Fail2Ban, VPNs, VLAN Segmentation, FreeRADIUS, Active Directory |
 | **Systems, Virtualization & Cloud** | Linux (Debian, Ubuntu, Oracle Linux), Windows Server, Proxmox, VMware, Docker, LVM, Nginx, MariaDB/MySQL, Oracle DB |
 | **Networking & Observability** | BGP, OSPF, MPLS, MTCRE, MTCNA, Zabbix, Grafana, Incident Response |
-| **Automation, Dev & AI** | Python, Shell/Scripting, Node.js, AI & Data Analytics |
+| **Automation, Dev & AI** | Python, Shell/Scripting, Node.js & AI |
 
 <br>
 
