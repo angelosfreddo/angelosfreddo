@@ -22,7 +22,7 @@ Hands-on background in cloud support, network engineering, virtualization, and p
 <br>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,aws,git,python,nodejs&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,aws,git,python,nodejs&theme=dark" alt="Tech Stack" />
 </div>
 
 <br>
